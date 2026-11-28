@@ -1,13 +1,11 @@
-// use prisma-8
-
 model User {
   id        Int @id @default(autoincrement())
   email     String @unique
   username  String?
   name      String?
-  nim       String? // Nomor Induk Mahasiswa
-  password  String? // Hash password (bcrypt)
-  role      String  @default("mahasiswa") // Hak Akses
+  nim       String?
+  password  String?
+  role      String  @default("mahasiswa")
   posts     Post[]
   createdAt DateTime @default(now())
 

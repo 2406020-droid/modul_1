@@ -3,7 +3,7 @@ import { createHmac } from 'crypto';
 
 export const AUTH_COOKIE_NAME = 'praktikum_session';
 
-const SESSION_MAX_AGE_MS = 7 * 24 * 60 * 60 * 1000; // 7 days
+const SESSION_MAX_AGE_MS = 7 * 24 * 60 * 60 * 1000;
 
 export type SessionUser = {
   id: number;
